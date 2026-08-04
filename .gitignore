@@ -50,3 +50,39 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# Visual Studio / .NET build artifacts
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.ncb
+*.opendb
+*.vsp
+*.vspx
+*.dll
+*.pdb
+*.cache
+
+# Build output
+bin/
+obj/
+Debug/
+**/bin/
+**/obj/
+**/Debug/
+
+# ASP.NET config files
+appsettings.Development.json
+*.pubxml.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Rider
+.idea/
+*.sln.iml
